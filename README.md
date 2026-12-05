@@ -53,7 +53,7 @@ I designed the lab to operate within an isolated virtual network. This allows me
 ## Network Architecture
 
 The lab is designed around a central domain controller responsible for authentication, DNS resolution and directory services. Domain-joined workstations and a file server provide an environment for testing user authentication, resource access and administrative policies.
-
+(architecture.png)
 ## Implementation
 
 ### 1. Virtual Network Configuration
@@ -112,7 +112,7 @@ For example:
 HR User Accounts
        |
        v
-GG_HR_Users
+HR_Users_SG
        |
        v
 DL_HR_Modify
@@ -185,17 +185,25 @@ Actual results and supporting evidence will be added as each test is completed.
 The project documentation covers the following implementation stages:
 
 1. VMware virtual network configuration.
+(SCREENSHOTS/01-vmware-host-only-network.png)
 2. Static IP address configuration.
+(SCREENSHOTS/02-dc01-static-ipv4.png)
 3. Windows Server configuration.
+(SCREENSHOTS/03-server-manager-dashboard.png)
 4. Active Directory Domain Services installation.
+(SCREENSHOTS/04-ad-ds-role-selection.png)
 5. Domain controller promotion.
+(SCREENSHOTS/05-new-forest-configuration.png)
 6. Organisational unit structure.
+(SCREENSHOTS/06-organisational-unit-structure.png)
 7. User and security group management.
+(SCREENSHOTS/07-departmental-user-creation.png)
 8. Workstation domain integration.
+(SCREENSHOTS/08-client-domain-join.png)
 9. File sharing and access permissions.
+(SCREENSHOTS/09-hr-share-permissions.png)
 10. Administrative delegation.
-
-Illustrative configuration images are provided to explain the implementation process. These are AI-generated illustrations, not actual captures from the virtual machines. Actual screenshots captured from the lab environment will be used as evidence of successful implementation and testing.
+(SCREENSHOTS/10-helpdesk-delegation.png)
 
 ## Skills Developed
 
@@ -255,4 +263,4 @@ This project is intended for educational purposes and professional development. 
 
 MSc Cybersecurity | IT Infrastructure | Security Engineering | Cloud Security
 
-This project forms part of my continuous learning journey towards developing expertise in cybersecurity, identity security and security engineering.
+This project is part of my continuous learning journey towards developing expertise in cybersecurity, identity security and security engineering.
