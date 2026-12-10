@@ -185,25 +185,25 @@ Actual results and supporting evidence will be added as each test is completed.
 The project documentation covers the following implementation stages:
 
 1. VMware virtual network configuration.
-!(SCREENSHOTS/01-vmware-host-only-network.png)
+![Vmware-network](SCREENSHOTS/01-vmware-host-only-network.png)
 2. Static IP address configuration.
-(SCREENSHOTS/02-dc01-static-ipv4.png)
+![static_ip_config](SCREENSHOTS/02-dc01-static-ipv4.png)
 3. Windows Server configuration.
-(SCREENSHOTS/03-server-manager-dashboard.png)
+![server_dash_board](SCREENSHOTS/03-server-manager-dashboard.png)
 4. Active Directory Domain Services installation.
-(SCREENSHOTS/04-ad-ds-role-selection.png)
+![adds_role_selection](SCREENSHOTS/04-ad-ds-role-selection.png)
 5. Domain controller promotion.
-(SCREENSHOTS/05-new-forest-configuration.png)
+![forest_config](SCREENSHOTS/05-new-forest-configuration.png)
 6. Organisational unit structure.
-(SCREENSHOTS/06-organisational-unit-structure.png)
+![OU_structure](SCREENSHOTS/06-organisational-unit-structure.png)
 7. User and security group management.
-(SCREENSHOTS/07-departmental-user-creation.png)
+![Department_creation](SCREENSHOTS/07-departmental-user-creation.png)
 8. Workstation domain integration.
-(SCREENSHOTS/08-client-domain-join.png)
+![workstation_domain](SCREENSHOTS/08-client-domain-join.png)
 9. File sharing and access permissions.
-(SCREENSHOTS/09-hr-share-permissions.png)
+![file_share](SCREENSHOTS/09-hr-share-permissions.png)
 10. Administrative delegation.
-(SCREENSHOTS/10-helpdesk-delegation.png)
+![rbac](SCREENSHOTS/10-helpdesk-delegation.png)
 
 ## Skills Developed
 
