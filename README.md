@@ -53,7 +53,7 @@ I designed the lab to operate within an isolated virtual network. This allows me
 ## Network Architecture
 
 The lab is designed around a central domain controller responsible for authentication, DNS resolution and directory services. Domain-joined workstations and a file server provide an environment for testing user authentication, resource access and administrative policies.
-
+![Architecture](/architecture.png)
 ## Implementation
 
 ### 1. Virtual Network Configuration
