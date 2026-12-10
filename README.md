@@ -53,7 +53,7 @@ I designed the lab to operate within an isolated virtual network. This allows me
 ## Network Architecture
 
 The lab is designed around a central domain controller responsible for authentication, DNS resolution and directory services. Domain-joined workstations and a file server provide an environment for testing user authentication, resource access and administrative policies.
-(architecture.png)
+
 ## Implementation
 
 ### 1. Virtual Network Configuration
@@ -185,7 +185,7 @@ Actual results and supporting evidence will be added as each test is completed.
 The project documentation covers the following implementation stages:
 
 1. VMware virtual network configuration.
-(SCREENSHOTS/01-vmware-host-only-network.png)
+!(SCREENSHOTS/01-vmware-host-only-network.png)
 2. Static IP address configuration.
 (SCREENSHOTS/02-dc01-static-ipv4.png)
 3. Windows Server configuration.
